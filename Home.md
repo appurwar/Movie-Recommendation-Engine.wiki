@@ -29,26 +29,26 @@ Surface Plots –
 
 •	For Train RMSE –  
 
-
+![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotRMSE_Train.png)
 Figure: Surface Plot for Train RMSE (Rank vs Lambda vs RMSE)
 
 
 
 •	For Test RMSE – 
 
-
+![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotRMSE.png)
 
 Figure: Surface Plot for Test RMSE (Rank vs Lambda vs RMSE) 
 
 •	For Train MRR – 
 
-![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotMRR.png)
+![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotMRR_Train.png)
   Figure: Surface Plot for Train MRR (Rank vs Lambda vs MRR)
 
 
 •	For Test MRR – 
 
-
+![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotMRR.png)
 
 Figure: Surface Plot for Test MRR (Rank vs Lambda vs MRR)
 
