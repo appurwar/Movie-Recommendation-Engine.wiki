@@ -25,40 +25,44 @@ All the results are stored as numpy arrays to revisit the results in future.
  
 # Results – 
 
-Surface Plots – 
+## Surface Plots – 
 
-•	For Train RMSE –  
+•	**For Train RMSE** –  
 
 ![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotRMSE_Train.png)
+
 Figure: Surface Plot for Train RMSE (Rank vs Lambda vs RMSE)
 
 
 
-•	For Test RMSE – 
+•	**For Test RMSE** – 
 
 ![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotRMSE.png)
 
 Figure: Surface Plot for Test RMSE (Rank vs Lambda vs RMSE) 
 
-•	For Train MRR – 
+•	**For Train MRR** – 
 
 ![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotMRR_Train.png)
-  Figure: Surface Plot for Train MRR (Rank vs Lambda vs MRR)
+  
+Figure: Surface Plot for Train MRR (Rank vs Lambda vs MRR)
 
 
-•	For Test MRR – 
+•	**For Test MRR** – 
 
 ![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotMRR.png)
 
 Figure: Surface Plot for Test MRR (Rank vs Lambda vs MRR)
 
-Mean and Standard Deviation –
+## Mean and Standard Deviation –
 
-•	For RMSE (over 3 iterations) – 
+•	**For RMSE** (over 3 iterations) – 
+![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/RMSE_Mean_SD.png)
 
 Figure 9: Mean and Standard Deviation (X-Axis: Rank, Y-Axis: RMSE)
 
-•	For MRR (over 3 iteration) –  
+•	**For MRR** (over 3 iteration) –  
+https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/MRR_Mean_SD.png
 
 Figure 10: Mean and Standard Deviation (X-Axis: Rank, Y-Axis: MRR)
 
