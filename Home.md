@@ -42,6 +42,7 @@ Figure: Surface Plot for Test RMSE (Rank vs Lambda vs RMSE) 
 
 •	For Train MRR – 
 
+![](https://github.com/appurwar/Movie-Recommendation-Engine/blob/master/SurfacePlotMRR.png)
   Figure: Surface Plot for Train MRR (Rank vs Lambda vs MRR)
 
 
@@ -67,4 +68,3 @@ As observed from the results, RMSE decreases and MRR increases as we increase th
 
 Similarly, for lambdas RMSE decreases and MRR increases when we decrease the value of lambda from 0.2 to 0.0002.
 Also, as the number of epochs increases on the data, RMSE decreases further and MRR increases, but the increase is minor after the initial few epochs and the improvement seems to plateau.
-
